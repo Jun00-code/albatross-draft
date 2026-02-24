@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.container {
+  margin-top: 200px;
+  position: relative;
+  z-index: 2;
+}
+
+input {
+  padding: 12px;
+  font-size: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+#celebrationText {
+  position: absolute;
+  top: 40%;
+  width: 100%;
+  font-size: 60px;
+  font-weight: bold;
+  opacity: 0;
+  transition: all 0.5s ease;
+  z-index: 2;
+}
+
+.flash {
+  animation: flashRed 0.5s ease;
+}
+
+@keyframes flashRed {
+  0% { background: black; }
+  50% { background: darkred; }
+  100% { background: black; }
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
